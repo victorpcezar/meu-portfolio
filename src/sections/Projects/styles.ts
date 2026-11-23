@@ -35,6 +35,7 @@ export const ProjectCard = styled.article`
   h3 {
     font-size: 1.15rem;
     font-weight: 700;
+    line-height: 1.35;
     color: ${({ theme }) => theme.colors.textPrimary};
   }
 
@@ -43,6 +44,7 @@ export const ProjectCard = styled.article`
     font-size: 0.88rem;
     line-height: 1.6;
     color: ${({ theme }) => theme.colors.textSecondary};
+    flex: 1; /* Absorve a diferença de altura entre os cards */
   }
 `
 
@@ -50,8 +52,8 @@ export const Top = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 8px;
+  gap: 12px;
+  min-height: 52px; /* Mantém a altura do topo consistente entre títulos curtos e longos */
 `
 
 export const Status = styled.span`
@@ -62,6 +64,16 @@ export const Status = styled.span`
   border-radius: 20px;
   background-color: ${({ theme }) => theme.colors.primarySoft};
   color: ${({ theme }) => theme.colors.primary};
+  flex-shrink: 0; /* Impede que a badge seja esmagada */
+  white-space: nowrap;
+`
+
+/* Novo wrapper para manter Tags e Links sempre juntos na parte inferior */
+export const Footer = styled.div`
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 `
 
 export const Tags = styled.ul`
@@ -84,7 +96,6 @@ export const Links = styled.div`
   display: flex;
   flex-wrap: wrap;
   gap: 8px 20px;
-  margin-top: auto;
 `
 
 export const MoreLink = styled.div`
