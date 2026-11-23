@@ -66,7 +66,7 @@ export const roadmap: RoadmapPhaseItem[] = [
             { id: 'ts-12', title: 'Classes com TypeScript', status: 'concluido' },
             { id: 'ts-13', title: 'Overload', status: 'concluido' },
             { id: 'ts-14', title: 'Type guard', status: 'concluido' },
-            { id: 'ts-15', title: 'Narrowing (Refinamento de tipos)', status: 'planejado' },
+            { id: 'ts-15', title: 'Narrowing (Refinamento de tipos)', status: 'concluido' },
             { id: 'ts-16', title: 'Tipos genéricos', status: 'planejado' },
             { id: 'ts-17', title: 'Records', status: 'planejado' },
             { id: 'ts-18', title: '"Annotation", "as" e "satisfies"', status: 'planejado' },
