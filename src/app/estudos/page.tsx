@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Header from '../../components/NavBar'
 import Footer from '../../components/Footer'
-import Roadmap from '../../sections/Roadmap'
+import Roadmap from '../../pages/Roadmap'
 
 export const metadata: Metadata = {
     title: 'Roadmap de estudos | Victor Pires',
