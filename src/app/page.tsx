@@ -1,11 +1,11 @@
 import Header from '../components/NavBar'
 import Footer from '../components/Footer'
-import Hero from '../pages/Hero'
-import About from '../pages/About'
-import StacksSection from '../pages/StacksSection'
-import Projects from '../pages/Projects'
-import Experience from '../pages/ProfessionalExp'
-import Education from '../pages/Education'
+import Hero from '../sections/Hero'
+import About from '../sections/About'
+import StacksSection from '../sections/StacksSection'
+import Projects from '../sections/Projects'
+import Experience from '../sections/ProfessionalExp'
+import Education from '../sections/Education'
 
 export default function Home() {
   return (
